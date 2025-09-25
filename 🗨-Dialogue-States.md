@@ -1,9 +1,9 @@
-# 📖 Overview
+## 📖 Overview
 
 Dialogue files are stored inside the states folder of each NPC.
 Each file represents a cycle (0.json, 1.json, etc.), and defines dialogues based on heart levels and conditions.
 
-# 📂 File Naming
+## 📂 File Naming
 
 N.json → Dialogue file for cycle N
 
@@ -13,8 +13,8 @@ Example:
 
 `1.json` → Cycle 1 dialogues
 
-# 📝 File Structure
-## Basic Example (0.json)
+## 📝 File Structure
+### Basic Example (0.json)
 ```json
 {
  "default": [
@@ -26,7 +26,7 @@ Example:
  }
 }
 ```
-## Rules
+### Rules
 
 Key → Heart level (e.g. "0", "2", "4")
 
@@ -38,7 +38,7 @@ Array → Multiple options, randomly chosen
 
 Object → Conditional dialogue
 
-# ⚙ Conditional Dialogues
+## ⚙ Conditional Dialogues
 
 Conditional dialogues are written as objects.
 Use supported condition keys (see Condition Keys
@@ -63,7 +63,7 @@ Example with multiple conditions
 ```
 👉 All conditions are treated as AND (all must be true).
 
-## 🎲 Randomization
+### 🎲 Randomization
 
 If you want multiple dialogue options at the same heart level:
 ```json
@@ -77,7 +77,7 @@ If you want multiple dialogue options at the same heart level:
 ```
 One of the lines will be picked randomly.
 
-# 🔗 Next Steps
+## 🔗 Next Steps
 
 Event Expansion Guide
 
