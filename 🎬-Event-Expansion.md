@@ -67,10 +67,3 @@ Event files use the same condition keys as dialogue files. Examples:
 * If multiple events are defined at the same heart level, the mod will log a **conflict warning**.
 * Use `strings` to separate dialogue text from the event script for easier localization.
 
----
-
-## 🔗 Next Steps
-
-* [[Dialogue States Guide]
-* [[Condition Keys Reference]
-* [[Relationship Cycle]
