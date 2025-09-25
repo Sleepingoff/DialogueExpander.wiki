@@ -70,16 +70,4 @@ Example: <code inline="">"!mail.clubCard"</code> means the player has <strong>no
  }
 }
 ```
-<hr>
-<h2>🔗 Next Steps</h2>
-<ul>
-<li>
-<p><a href="">Dialogue States Guide</a></p>
-</li>
-<li>
-<p><a href="">Event Expansion Guide</a></p>
-</li>
-<li>
-<p><a href="">Relationship Cycle</a></p>
-</li>
-</ul></body></html>
+</body></html>
