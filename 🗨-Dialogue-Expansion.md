@@ -76,11 +76,3 @@ If you want multiple dialogue options at the same heart level:
 }
 ```
 One of the lines will be picked randomly.
-
-## 🔗 Next Steps
-
-Event Expansion Guide
-
-Condition Keys Reference
-
-Relationship Cycle
