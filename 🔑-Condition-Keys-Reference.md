@@ -6,21 +6,20 @@ Conditions can be written using either the **short key** or the **full name**, a
 ---
 
 ## 📌 Condition Keys
-
-| Short | Full name   | Description                           | Example                                                      |
-| ----- | ----------- | ------------------------------------- | ------------------------------------------------------------ |
-| `w`   | weather     | Weather (5 fixed types)               | `"Sunny"`, `"Rainy"`, `"Snowy"`, `"Storm"`, `"GreenRain"`    |
-| `t`   | time        | Time (range only)                     | `"0600-1200"`, `"1800-2400"`                                 |
-| `l`   | location    | Location                              | `"Town"`, `"Indoor"`, `"Outdoor"`, `"Patio"`, `"SpouseRoom"` |
-| `d`   | date        | Absolute date                         | `"spring_15"`, `"Mon"`, `["spring", "Mon", 15]`              |
-| `ds`  | daysInState | Days since the current state started  | `0` (first day), `7` (7th day), `100` (100th day)            |
-| `a`   | action      | Spouse action events                  | `"jobLeave"`, `"funLeave"`, `"jobReturn"`, `"funReturn"`     |
-| `i`   | item        | Item requirement                      | `458`, `[458,460]`                                           |
-| `f`   | flag        | Progress flags (mail, events, orders, recipes, crafts, keys) | `"mail.intro"`, `"recipe.Pizza"`, `"bool.TownKey"` |
-| `e`   | event       | Event seen condition                  | `"1001"`, `"!1002"`                                          |
-| `k`   | kids        | Number of children                    | `0` (none), `1` (one child), `2` (two children)              |
-| `c`   | chance      | Probability (0–100, %)                | `5` (5% chance), `80` (80% chance)                           |
-| `r`   | rel         | Relationship state                    | `"spouse"`, `"exspouse"`, `"dating"`                         |
+| Short | Full name   | Description                            | Example                                      |
+| ----- | ----------- | -------------------------------------- | -------------------------------------------- |
+| `w`   | weather     | Weather (5 fixed types)                | `"Sunny"`, `"Rainy"`, `"Snowy"`, `"Storm"`, `"GreenRain"` |
+| `t`   | time        | Time (range only)                      | `"0600-1200"`, `"1800-2400"`                 |
+| `l`   | location    | Location                               | `"Town"`, `"Indoor"`, `"Outdoor"`, `"Patio"`, `"SpouseRoom"` |
+| `d`   | date        | Absolute date                          | `"spring_15"`, `"Mon"`, `["spring", "Mon", 15]` |
+| `ds`  | daysInState | Days since current state started       | `0` (first day), `7` (7th day), `100` (100th day) |
+| `a`   | action      | Spouse action events / special actions | `"jobLeave"`, `"funReturn"`, `"nobed"`       |
+| `i`   | item        | Item condition                         | `458`, `[458,460]`                           |
+| `f`   | flag        | Flags (mail, events, orders, recipes)  | `"mail.intro"`, `"recipe.Pizza"`, `"bool.TownKey"` |
+| `k`   | kids        | Number of children                     | `0` (none), `1` (one child), `2` (two children) |
+| `c`   | chance      | Probability (0–100, %)                 | `5` (5% chance), `80` (80% chance)           |
+| `r`   | rel         | Relationship state                     | `"spouse"`, `"exspouse"`, `"dating"`         |
+| `luck`| luck        | Player’s daily luck (good/neutral/bad) | `"good"`, `"neutral"`, `"bad"`               |
 
 ---
 
